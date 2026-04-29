@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamid Khoshfekr Rudsari, Ph.D. — Data Scientist &amp; Researcher</title>
+    <meta name="description" content="Personal website of Dr. Hamid Khoshfekr Rudsari – Data Scientist Manager, AI/ML researcher, and computational biologist.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS for map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav id="navbar">
+    <div class="nav-container">
+        <a href="#hero" class="nav-logo">HKR</a>
+        <button class="nav-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#map">Global Footprint</a></li>
+            <li><a href="#services">Professional Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===================== HERO SECTION ===================== -->
+<section id="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Hamid Khoshfekr Rudsari<span class="hero-degree">, Ph.D.</span></h1>
+            <p class="hero-title">Data Scientist Manager</p>
+            <p class="hero-subtitle">Quest Diagnostics · Healthcare Analytics Solutions</p>
+            <p class="hero-tagline">Translating large-scale health data into clinically actionable insights through AI, machine learning, and computational biology.</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+            <div class="hero-links">
+                <a href="https://www.linkedin.com/in/hamid-khoshfekr-rudsari-379414b7/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/khoshfekr1994" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://scholar.google.com/citations?user=a_RMvBcAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                <a href="mailto:khoshfekr1994@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-photo-wrapper">
+                <img src="Hamid.png" alt="Dr. Hamid Khoshfekr Rudsari" class="hero-photo" onerror="this.style.display='none'; document.querySelector('.hero-initials').style.display='flex';">
+                <div class="hero-initials" style="display:none;">HKR</div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+    </div>
+</section>
+
+<!-- ===================== STATS COUNTER ===================== -->
+<section id="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card" data-target="30" data-suffix="+">
+                <div class="stat-icon"><i class="fas fa-file-alt"></i></div>
+                <div class="stat-number">0</div>
+                <div class="stat-label">Publications</div>
+            </div>
+            <div class="stat-card" data-target="50" data-suffix="M+">
+                <div class="stat-icon"><i class="fas fa-database"></i></div>
+                <div class="stat-number">0</div>
+                <div class="stat-label">Patient Records Analyzed</div>
+            </div>
+            <div class="stat-card" data-target="7" data-suffix="+">
+                <div class="stat-icon"><i class="fas fa-award"></i></div>
+                <div class="stat-number">0</div>
+                <div class="stat-label">Awards & Grants</div>
+            </div>
+            <div class="stat-card" data-target="6" data-suffix="">
+                <div class="stat-icon"><i class="fas fa-university"></i></div>
+                <div class="stat-number">0</div>
+                <div class="stat-label">Institutions</div>
+            </div>
+            <div class="stat-card" data-target="5" data-suffix="+">
+                <div class="stat-icon"><i class="fas fa-flask"></i></div>
+                <div class="stat-number">0</div>
+                <div class="stat-label">Years Research & Development Experience</div>
+            </div>
+            <div class="stat-card" data-target="10" data-suffix="+">
+                <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                <div class="stat-number">0</div>
+                <div class="stat-label">AI/ML Projects</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== ABOUT / SUMMARY ===================== -->
+<section id="about">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">01.</span> Professional Summary</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Dr. Hamid Khoshfekr Rudsari is a <strong>Data Scientist Manager</strong> in Healthcare Analytics Solutions (HAS) at <strong>Quest Diagnostics</strong>, where he leads the development of advanced AI and machine learning pipelines for multi-disease early detection and predictive analytics. His work involves creating digital twins for over a million patients, developing NLP pipelines for cancer data analysis, and building predictive models for genetic mutations like BRCA1/2 using data from over <strong>50 million patients</strong>.</p>
+                <p>Previously, he was a <strong>Postdoctoral Fellow</strong> at <strong>The University of Texas M.D. Anderson Cancer Center</strong>, specializing in AI methodologies for biomarker discovery using multi-omics approaches — including proteomics, spatial transcriptomics, and single-cell RNA sequencing — to advance precision oncology.</p>
+                <p>Dr. Khoshfekr Rudsari earned his Ph.D. in Medicine and Health Sciences from the <strong>University of Oslo</strong>, where his dissertation focused on modeling digital twins of nanoparticle delivery for cardiovascular disease treatment. His work has resulted in over <strong>30 peer-reviewed publications</strong> in high-impact journals, and he has been recognized with the <strong>Best Paper Award at ACM SenSys 2021</strong> and multiple research grants.</p>
+            </div>
+            <div class="about-highlights">
+                <div class="highlight-card">
+                    <i class="fas fa-brain"></i>
+                    <h4>AI / Machine Learning</h4>
+                    <p>Transformers, LLMs, gradient boosted models, neural networks, agentic AI</p>
+                </div>
+                <div class="highlight-card">
+                    <i class="fas fa-dna"></i>
+                    <h4>Computational Biology</h4>
+                    <p>Multi-omics, GWAS, scRNA-seq, spatial transcriptomics, proteomics</p>
+                </div>
+                <div class="highlight-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Data Science</h4>
+                    <p>Predictive analytics, 50M+ patient datasets, Snowflake, pipeline development</p>
+                </div>
+                <div class="highlight-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h4>Healthcare & Medicine</h4>
+                    <p>Early cancer detection, digital twins, biomarker discovery, precision medicine</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== EXPERIENCE TIMELINE ===================== -->
+<section id="experience">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">02.</span> Professional Experience</h2>
+        <div class="timeline">
+            <!-- Quest Diagnostics -->
+            <div class="timeline-item" data-year="2026">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Data Scientist Manager</h3>
+                        <span class="timeline-company">Innovation Architecture Advanced Analytics (IA3), Healthcare Analytics Solutions (HAS)</span>
+                        <span class="timeline-company">Quest Diagnostics, Secaucus, NJ</span>
+                        <span class="timeline-date">Jan 2026 – Present</span>
+                    </div>
+                    <div class="timeline-tags">
+                        <span class="tag tag-ai">AI/ML</span>
+                        <span class="tag tag-data">Data Science</span>
+                        <span class="tag tag-health">Healthcare</span>
+                    </div>
+                    <div class="timeline-details">
+                        <div class="detail-group">
+                            <h4><i class="fas fa-robot"></i> AI/ML</h4>
+                            <ul>
+                                <!-- <li>Developed auto-encoder transformer model creating <strong>1M patients' digital twins</strong> for diagnosis prediction</li> -->
+                                <li>Built AI/NLP pipeline for cancer data from <strong>3M biopsy reports</strong> across USA</li>
+                                <li>Developing multi-disease early detection ML pipeline using different biomarkers processing <strong>1M patients</strong> with LightGBM, XGBoost, Random Forest, Neural Networks</li>
+                                <li>Created predictive BRCA1/BRCA2 mutation detection models</li>
+                                <li>Built ML pipeline for <strong>100s of genetic mutations</strong> from 500K genomic data</li>
+                            </ul>
+                        </div>
+                        <div class="detail-group">
+                            <h4><i class="fas fa-database"></i> Data Science</h4>
+                            <ul>
+                                <li>Snowflake SQL development for <strong>50M+ patient</strong> data extraction (EHR, labs, genomics)</li>
+                                <li>End-to-end data science pipeline development</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MD Anderson -->
+            <div class="timeline-item" data-year="2024">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Postdoctoral Fellow</h3>
+                        <span class="timeline-company">Department of Biostatistics</span>
+                        <span class="timeline-company">MD Anderson Cancer Center, Houston, TX</span>
+                        <span class="timeline-date">Sep 2024 – Jan 2026</span>
+                    </div>
+                    <div class="timeline-tags">
+                        <span class="tag tag-ai">AI/ML</span>
+                        <span class="tag tag-bio">Multi-Omics</span>
+                        <span class="tag tag-research">Research</span>
+                    </div>
+                    <div class="timeline-details">
+                        <div class="detail-group">
+                            <h4><i class="fas fa-robot"></i> AI/ML Highlights</h4>
+                            <ul>
+                                <li><strong>SMAGS-LASSO:</strong> Novel feature selection method achieving 21.5% improvement in sensitivity over LASSO for early cancer detection</li>
+                                <li><strong>SPaR:</strong> Spatial peptide pattern recognition with 40% improvement in AUC vs protein-level analysis</li>
+                                <li><strong>EXPRO-AI:</strong> Expert AI agent for automated proteomics analysis</li>
+                                <li><strong>Multi-Agent Biomarker Analyzer:</strong> OpenAI GPT-4 + LangChain integration</li>
+                                <li><strong>LLM Biomarker Analyzer:</strong> Ollama-based interactive analysis platform</li>
+                            </ul>
+                        </div>
+                        <div class="detail-group">
+                            <h4><i class="fas fa-dna"></i> Multi-Omics</h4>
+                            <ul>
+                                <li>Single-cell RNA-seq and spatial transcriptomics pipelines</li>
+                                <li>Built RShiny web applications for lung cancer analysis</li>
+                                <li>Proteomics biomarker discovery for PLCO Cancer Screening Trial</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Oslo University Hospital - Postdoc -->
+            <div class="timeline-item" data-year="2023">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Postdoctoral Fellow</h3>
+                        <span class="timeline-company">Department of Rheumatology</span>
+                        <span class="timeline-company">Oslo University Hospital, Oslo, Norway</span>
+                        <span class="timeline-date">Sep 2023 – Sep 2024</span>
+                    </div>
+                    <div class="timeline-tags">
+                        <span class="tag tag-bio">Statistical Genetics</span>
+                        <span class="tag tag-research">GWAS</span>
+                        <span class="tag tag-data">Epidemiology</span>
+                    </div>
+                    <div class="timeline-details">
+                        <div class="detail-group">
+                            <ul>
+                                <li>Led PREVENT JIA project analyzing <strong>100K+ samples</strong> from MoBa cohort</li>
+                                <li>Developed GWAS meta-analysis and polygenic risk scores for juvenile idiopathic arthritis</li>
+                                <li>Discovered novel genomic risk loci shared between JIA and autoimmune diseases</li>
+                                <li>Gene-environment interaction studies and HLA imputation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Oslo University Hospital - PhD -->
+            <div class="timeline-item" data-year="2020">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Ph.D. Fellow</h3>
+                        <span class="timeline-company">Intervention Centre</span>
+                        <span class="timeline-company">Oslo University Hospital, Oslo, Norway</span>
+                        <span class="timeline-date">Sep 2020 – Sep 2023</span>
+                    </div>
+                    <div class="timeline-tags">
+                        <span class="tag tag-research">Computational Biology</span>
+                        <span class="tag tag-ai">ML</span>
+                        <span class="tag tag-bio">RNA-seq</span>
+                    </div>
+                    <div class="timeline-details">
+                        <div class="detail-group">
+                            <ul>
+                                <li>Mathematical modeling of nanoparticle drug delivery with 3D PDE solvers</li>
+                                <li>RNA-seq analysis in collaboration with Stanford University</li>
+                                <li>Engineered cardiac electrophysiology models for therapeutic simulations</li>
+                                <li>Funded by Research Council of Norway (grant #287112)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Michigan State -->
+            <div class="timeline-item" data-year="2022">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <h3>Visiting Scholar</h3>
+                        <span class="timeline-company">Institute for Quantitative Health Science and Engineering (IQ)</span>
+                        <span class="timeline-company">Michigan State University, East Lansing, MI</span>
+                        <span class="timeline-date">Sep 2022 – Mar 2023</span>
+                    </div>
+                    <div class="timeline-tags">
+                        <span class="tag tag-research">Wet Lab</span>
+                        <span class="tag tag-bio">Computational Biology</span>
+                    </div>
+                    <div class="timeline-details">
+                        <div class="detail-group">
+                            <ul>
+                                <li>Interdisciplinary research on Human Heart Organoids-derived extracellular vesicles</li>
+                                <li>Biodistribution modeling using computational biology approaches</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section id="education">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">03.</span> Education</h2>
+        <div class="education-grid">
+            <div class="edu-card">
+                <div class="edu-icon"><i class="fas fa-user-graduate"></i></div>
+                <div class="edu-degree">Ph.D. in Medicine and Health Sciences</div>
+                <div class="edu-school">University of Oslo, Norway</div>
+                <div class="edu-year">2020 – 2023</div>
+                <div class="edu-thesis">
+                    <strong>Thesis:</strong> Modeling Aspects of the Extracellular Vesicles-mediated Bio-nano Communication for Medical Applications
+                </div>
+                <div class="edu-advisor"><strong>Supervisor:</strong> Prof. Ilangko Balasingham</div>
+            </div>
+            <div class="edu-card">
+                <div class="edu-icon"><i class="fas fa-microscope"></i></div>
+                <div class="edu-degree">M.Sc. in Biomedical Engineering</div>
+                <div class="edu-school">Tarbiat Modares University, Tehran, Iran</div>
+                <div class="edu-year">2017 – 2020</div>
+                <div class="edu-thesis">
+                    <strong>Thesis:</strong> An Optimization on Binary Concentration Shift Keying Modulation in Molecular Communication
+                </div>
+                <div class="edu-advisor"><strong>Supervisor:</strong> Prof. Mahdi Orooji</div>
+            </div>
+            <div class="edu-card">
+                <div class="edu-icon"><i class="fas fa-bolt"></i></div>
+                <div class="edu-degree">B.Sc. in Electrical Engineering</div>
+                <div class="edu-school">K. N. Toosi University of Technology, Tehran, Iran</div>
+                <div class="edu-year">2013 – 2017</div>
+                <div class="edu-thesis">
+                    <strong>Thesis:</strong> Design and Implementation of the Modulation Block for Fiber-Optical Communication System
+                </div>
+                <div class="edu-advisor"><strong>Supervisor:</strong> Prof. Lotfollah Beygi</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">04.</span> Technical Skills</h2>
+        
+        <div class="skills-layout">
+            <!-- Skill Bars -->
+            <div class="skills-bars-section">
+                <h3 class="skills-subtitle">Programming & Tools</h3>
+                <div class="skill-bar-group">
+                    <div class="skill-bar" data-skill="Python" data-level="95">
+                        <div class="skill-info"><span class="skill-name">Python</span><span class="skill-percent">95%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="R" data-level="90">
+                        <div class="skill-info"><span class="skill-name">R</span><span class="skill-percent">90%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="SQL / Snowflake" data-level="85">
+                        <div class="skill-info"><span class="skill-name">SQL / Snowflake</span><span class="skill-percent">85%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="Bash" data-level="80">
+                        <div class="skill-info"><span class="skill-name">Bash / Shell</span><span class="skill-percent">80%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="MATLAB" data-level="75">
+                        <div class="skill-info"><span class="skill-name">MATLAB</span><span class="skill-percent">75%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                </div>
+
+                <h3 class="skills-subtitle">ML & AI</h3>
+                <div class="skill-bar-group">
+                    <div class="skill-bar" data-skill="Scikit-learn / ML" data-level="95">
+                        <div class="skill-info"><span class="skill-name">Scikit-learn / Classical ML</span><span class="skill-percent">95%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="Deep Learning" data-level="85">
+                        <div class="skill-info"><span class="skill-name">Deep Learning / Transformers</span><span class="skill-percent">85%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="LLM / NLP" data-level="85">
+                        <div class="skill-info"><span class="skill-name">LLM / NLP / Agentic AI</span><span class="skill-percent">85%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="TensorFlow" data-level="80">
+                        <div class="skill-info"><span class="skill-name">TensorFlow / PyTorch</span><span class="skill-percent">80%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                </div>
+
+                <h3 class="skills-subtitle">Bioinformatics & Omics</h3>
+                <div class="skill-bar-group">
+                    <div class="skill-bar" data-skill="Proteomics" data-level="90">
+                        <div class="skill-info"><span class="skill-name">Proteomics Analysis</span><span class="skill-percent">90%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="scRNA-seq" data-level="85">
+                        <div class="skill-info"><span class="skill-name">scRNA-seq / Spatial Transcriptomics</span><span class="skill-percent">85%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="GWAS" data-level="85">
+                        <div class="skill-info"><span class="skill-name">GWAS / Statistical Genetics</span><span class="skill-percent">85%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                    <div class="skill-bar" data-skill="RNA-seq" data-level="85">
+                        <div class="skill-info"><span class="skill-name">RNA-seq / NGS</span><span class="skill-percent">85%</span></div>
+                        <div class="skill-track"><div class="skill-fill"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Network Graph -->
+            <div class="skills-network-section">
+                <h3 class="skills-subtitle">Research Areas Network</h3>
+                <div id="network-graph"></div>
+            </div>
+        </div>
+
+        <!-- Skill Tags Cloud -->
+        <div class="skills-cloud">
+            <h3 class="skills-subtitle">Tools & Platforms</h3>
+            <div class="tag-cloud">
+                <span class="cloud-tag size-lg">Snowflake</span>
+                <span class="cloud-tag size-md">Docker</span>
+                <span class="cloud-tag size-lg">Git</span>
+                <span class="cloud-tag size-sm">Power BI</span>
+                <span class="cloud-tag size-md">HPC Clusters</span>
+                <span class="cloud-tag size-lg">Seurat</span>
+                <span class="cloud-tag size-md">RShiny</span>
+                <span class="cloud-tag size-sm">Streamlit</span>
+                <span class="cloud-tag size-md">FastAPI</span>
+                <span class="cloud-tag size-lg">Pandas</span>
+                <span class="cloud-tag size-lg">NumPy</span>
+                <span class="cloud-tag size-md">Matplotlib</span>
+                <span class="cloud-tag size-sm">ggplot2</span>
+                <span class="cloud-tag size-md">DESeq2</span>
+                <span class="cloud-tag size-sm">PLINK</span>
+                <span class="cloud-tag size-md">Regenie</span>
+                <span class="cloud-tag size-sm">Cytoscape</span>
+                <span class="cloud-tag size-md">Cell Ranger</span>
+                <span class="cloud-tag size-sm">PRSice</span>
+                <span class="cloud-tag size-md">LangChain</span>
+                <span class="cloud-tag size-sm">Ollama</span>
+                <span class="cloud-tag size-md">OpenAI API</span>
+                <span class="cloud-tag size-lg">Scikit-learn</span>
+                <span class="cloud-tag size-md">TensorFlow</span>
+                <span class="cloud-tag size-sm">Jira</span>
+                <span class="cloud-tag size-md">Confluence</span>
+                <span class="cloud-tag size-sm">VS Code</span>
+                <span class="cloud-tag size-md">glmnet</span>
+                <span class="cloud-tag size-sm">IPA</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== PUBLICATIONS ===================== -->
+<section id="publications">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">05.</span> Selected Publications</h2>
+
+        <div class="pub-filter-bar">
+            <button class="pub-filter active" data-filter="all">All</button>
+            <button class="pub-filter" data-filter="leading">Leading Author</button>
+            <button class="pub-filter" data-filter="co-leading">Co-leading</button>
+            <button class="pub-filter" data-filter="collaborator">Collaborator</button>
+            <button class="pub-filter" data-filter="conference">Conference</button>
+        </div>
+
+        <div class="publications-list">
+            <!-- Leading Author -->
+            <div class="pub-item" data-category="leading">
+                <div class="pub-year">2026</div>
+                <div class="pub-details">
+                    <h4>Novel Genomic Risk Loci shared between JIA and HLA-associated Autoimmune Diseases</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, P. Jaholkowski, S. Bastakoti, et al.</p>
+                    <p class="pub-journal"><em>medRxiv</em> (2026)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="leading">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>Digital Twins in Healthcare: A Comprehensive Review and Future Directions</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, B. Tseng, H. Zhu, et al.</p>
+                    <p class="pub-journal"><em>Frontiers in Digital Health</em>, Volume 7 (2025)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="leading">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>SMAGS-LASSO: A Novel Feature Selection Method for Sensitivity Maximization in Early Cancer Detection</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, S. Khorami-Sarvestani, J. Fahrmann, et al.</p>
+                    <p class="pub-journal"><em>Cancer Epidemiology, Biomarkers & Prevention</em>, 34(12): 2259–2266 (2025)</p>
+                    <a href="https://doi.org/10.1158/1055-9965.EPI-25-1032" class="pub-link" target="_blank"><i class="fas fa-external-link-alt"></i> DOI</a>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="leading">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>Nonlinearity and sex differences in the performance of a PRS for juvenile idiopathic arthritis</h4>
+                    <p class="pub-authors">K.L. Haftorn*, <strong>H. Khoshfekr Rudsari*</strong> (shared first), et al.</p>
+                    <p class="pub-journal"><em>Frontiers in Immunology</em>, Volume 16 (2025)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="leading">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>An Intercellular Communication System for Intra-Body Communication Networks</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, M. Damrath, M. Zoofaghari, et al.</p>
+                    <p class="pub-journal"><em>IEEE Transactions on Communications</em>, vol. 73, no. 2 (2025)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="leading">
+                <div class="pub-year">2023</div>
+                <div class="pub-details">
+                    <h4>The End-to-End Molecular Communication Model of EV-Based Drug Delivery</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, M. Zoofaghari, M. Veletić, et al.</p>
+                    <p class="pub-journal"><em>IEEE Transactions on NanoBioscience</em>, vol. 22, no. 3 (2023)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="leading">
+                <div class="pub-year">2021</div>
+                <div class="pub-details">
+                    <h4>Targeted Drug Delivery for Cardiovascular Disease: Modeling of Modulated EV Release Rates</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, M. Veletić, J. Bergsland, I. Balasingham</p>
+                    <p class="pub-journal"><em>IEEE Transactions on NanoBioscience</em>, vol. 20, no. 4 (2021)</p>
+                </div>
+            </div>
+
+            <!-- Co-leading -->
+            <div class="pub-item" data-category="co-leading">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>Validation of a blood test for multi-cancer risk stratification in smokers</h4>
+                    <p class="pub-authors">J. Fahrmann, E. Irajizad*, <strong>H. Khoshfekr Rudsari</strong>, et al.</p>
+                    <p class="pub-journal">Submitted to <em>Journal of Clinical Oncology (JCO)</em>, 2025</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="co-leading">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>Rank-based learning: a novel high-throughput algorithm resilient to missing data</h4>
+                    <p class="pub-authors">L. Song, <strong>H. Khoshfekr Rudsari</strong>, J. Fahrmann, et al.</p>
+                    <p class="pub-journal"><em>Briefings in Bioinformatics</em>, Volume 26, Issue 6 (2025)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="co-leading">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>Incidence and genetic risk of JIA in Norway by latitude</h4>
+                    <p class="pub-authors">S.V. Hestetun, <strong>H. Khoshfekr Rudsari</strong>, et al.</p>
+                    <p class="pub-journal"><em>Arthritis & Rheumatology</em>, Volume 77, Issue 4 (2025)</p>
+                </div>
+            </div>
+
+            <!-- Collaborator -->
+            <div class="pub-item" data-category="collaborator">
+                <div class="pub-year">2026</div>
+                <div class="pub-details">
+                    <h4>Association of blood levels of forever plastics with lung cancer mortality</h4>
+                    <p class="pub-authors">E. Irajizad, J. Fahrmann, R. Wu, <strong>H. Khoshfekr Rudsari</strong>, et al.</p>
+                    <p class="pub-journal"><em>Clinical Cancer Research</em> (2026)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="collaborator">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>Long-chain sulfatide enrichment in IPMN-associated pancreatic cancers</h4>
+                    <p class="pub-authors">Y. Chen, R. Ballarò, et al. (incl. <strong>H. Khoshfekr Rudsari</strong>)</p>
+                    <p class="pub-journal"><em>Gut</em> (2025)</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="collaborator">
+                <div class="pub-year">2024</div>
+                <div class="pub-details">
+                    <h4>Intercellular pathways of cancer treatment-related cardiotoxicity</h4>
+                    <p class="pub-authors">S. Logotheti, <strong>H. Khoshfekr Rudsari*</strong> (shared second), et al.</p>
+                    <p class="pub-journal"><em>Pharmacology & Therapeutics</em>, vol. 260 (2024)</p>
+                </div>
+            </div>
+
+            <!-- Conference -->
+            <div class="pub-item" data-category="conference">
+                <div class="pub-year">2025</div>
+                <div class="pub-details">
+                    <h4>SMAGS-LASSO: Feature Selection for Sensitivity Maximization in Early Cancer Detection</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, et al.</p>
+                    <p class="pub-journal"><em>IEEE-EMBS BHI 2025</em>, Georgia Tech, Atlanta, GA</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="conference">
+                <div class="pub-year">2023</div>
+                <div class="pub-details">
+                    <h4>Human Heart Organoid-derived Extracellular Vesicles for Cardiac Intercellular Communication</h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, C. O'Hern, et al.</p>
+                    <p class="pub-journal"><em>ACM NANOCOM '23</em>, Warwick, UK</p>
+                </div>
+            </div>
+
+            <div class="pub-item" data-category="conference">
+                <div class="pub-year">2021</div>
+                <div class="pub-details">
+                    <h4>Cardiac Bio-Nanonetwork: ECM Modeling for EV Propagation <span class="award-badge"><i class="fas fa-trophy"></i> Best Paper Award</span></h4>
+                    <p class="pub-authors"><strong>H. Khoshfekr Rudsari</strong>, M. Veletić, et al.</p>
+                    <p class="pub-journal"><em>ACM SenSys '21</em>, Coimbra, Portugal</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pub-cta">
+            <a href="https://scholar.google.com/citations?user=a_RMvBcAAAAJ&hl=en" target="_blank" class="btn btn-secondary">
+                <i class="fas fa-graduation-cap"></i> View All on Google Scholar
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== AWARDS ===================== -->
+<section id="awards">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">06.</span> Awards & Grants</h2>
+        <div class="awards-grid">
+            <div class="award-card">
+                <div class="award-icon"><i class="fas fa-trophy"></i></div>
+                <div class="award-year">2024</div>
+                <h4>Postdoctoral Scholarship</h4>
+                <p class="award-org">MD Anderson Cancer Center</p>
+                <p class="award-desc">Awarded for research on early cancer detection using biostatistical and bioinformatics tools with multi-omics datasets</p>
+            </div>
+            <div class="award-card">
+                <div class="award-icon"><i class="fas fa-globe-europe"></i></div>
+                <div class="award-year">2024</div>
+                <h4>COST-DYNALIFE Travel Grant</h4>
+                <p class="award-org">European Cooperation in Science & Technology</p>
+                <p class="award-desc">Travel grants for DYNALIFE meetings in Thessaloniki, Greece and Mülheim, Germany</p>
+            </div>
+            <div class="award-card">
+                <div class="award-icon"><i class="fas fa-medal"></i></div>
+                <div class="award-year">2023</div>
+                <h4>Postdoctoral Scholarship</h4>
+                <p class="award-org">Oslo University Hospital</p>
+                <p class="award-desc">Research on genetic factors of juvenile idiopathic arthritis using statistical genetics</p>
+            </div>
+            <div class="award-card">
+                <div class="award-icon"><i class="fas fa-plane"></i></div>
+                <div class="award-year">2023</div>
+                <h4>COST-DYNALIFE Travel Grant</h4>
+                <p class="award-org">European Cooperation in Science & Technology</p>
+                <p class="award-desc">Conference in Venice, Italy — Towards Excellence in Theoretical Biology</p>
+            </div>
+            <div class="award-card featured">
+                <div class="award-icon"><i class="fas fa-money-check-alt"></i></div>
+                <div class="award-year">2022</div>
+                <h4>Research Stays Abroad Funding</h4>
+                <p class="award-org">Research Council of Norway</p>
+                <p class="award-desc">$13,200 funding for research at Michigan State University</p>
+            </div>
+            <div class="award-card featured">
+                <div class="award-icon"><i class="fas fa-star"></i></div>
+                <div class="award-year">2021</div>
+                <h4>Best Paper Award</h4>
+                <p class="award-org">ACM SenSys 2021</p>
+                <p class="award-desc">Best Work-in-Progress Paper at the 2nd ACM International Workshop on Nanoscale Computing</p>
+            </div>
+            <div class="award-card">
+                <div class="award-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="award-year">2020</div>
+                <h4>Three-Year PhD Scholarship</h4>
+                <p class="award-org">Oslo University Hospital</p>
+                <p class="award-desc">Full PhD scholarship at the Faculty of Medicine, University of Oslo</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== WORLD MAP ===================== -->
+<section id="map">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">07.</span> Global Research Footprint</h2>
+        <p class="section-desc">International research experience across leading institutions in 4 countries.</p>
+        <div id="world-map"></div>
+        <div class="map-legend">
+            <span class="legend-item"><span class="legend-dot dot-work"></span> Work / Research</span>
+            <span class="legend-item"><span class="legend-dot dot-visit"></span> Visiting Scholar</span>
+            <span class="legend-item"><span class="legend-dot dot-edu"></span> Education</span>
+            <span class="legend-item"><span class="legend-dot dot-conf"></span> Conferences</span>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== PROFESSIONAL SERVICES ===================== -->
+<section id="services">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">08.</span> Professional Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h4><i class="fas fa-chalkboard-teacher"></i> Mentorship</h4>
+                <ul>
+                    <li>Supervised Master's and PhD students at NTNU, MD Anderson Cancer Center</li>
+                    <li>Co-supervised graduate research in multi-modal RNA-seq/MRI integration</li>
+                    <li>Co-instructor on bioinformatics in PCCSM program</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <h4><i class="fas fa-search"></i> Peer Review</h4>
+                <p class="review-count">59+ papers reviewed</p>
+                <ul>
+                    <li>IEEE T-MBMC (16), IEEE TNB (8), Elsevier Nano Comm (7)</li>
+                    <li>Wiley Advanced (5), J. Royal Society Interface (2)</li>
+                    <li>IEEE TCOM, IEEE BHI (8), ACM NANOCOM (2)</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <h4><i class="fas fa-users"></i> Leadership & Membership</h4>
+                <ul>
+                    <li>Social Chair — 8th Workshop on Molecular Communication, Oslo</li>
+                    <li>COST Action WG Member — TREASURE (CA22114) & DYNALIFE (CA21169)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title"><span class="title-number">09.</span> Get in Touch</h2>
+        <div class="contact-grid">
+            <a href="mailto:khoshfekr1994@gmail.com" class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <span>khoshfekr1994@gmail.com</span>
+            </a>
+            <a href="tel:+18324179388" class="contact-card">
+                <i class="fas fa-phone"></i>
+                <span>+1 (832) 417-9388</span>
+            </a>
+            <a href="tel:+4748620288" class="contact-card">
+                <i class="fas fa-phone"></i>
+                <span>+47 486-202-88</span>
+            </a>
+            <a href="https://www.linkedin.com/in/hamid-khoshfekr-rudsari-379414b7/" target="_blank" class="contact-card">
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/khoshfekr1994" target="_blank" class="contact-card">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+            </a>
+            <a href="https://scholar.google.com/citations?user=a_RMvBcAAAAJ&hl=en" target="_blank" class="contact-card">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Google Scholar</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Hamid Khoshfekr Rudsari. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
